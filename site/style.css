@@ -59,6 +59,7 @@ figcaption{padding-top:12px;line-height:1.300}figcaption b{font:400 1.300em/1.20
 .others .windows{--w:clamp(130px,15vw,200px)}.others .label{font-size:30px}
 
 dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--page);color:var(--ink)}
+dialog::backdrop{background:var(--page)}
 dialog[open]{display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr);place-items:center;padding:24px 84px 18px}
 dialog img{max-width:100%;max-height:100%;width:auto;object-fit:contain}
 dialog p{margin:12px 0 0;font:26px/1.2 var(--hand)}
